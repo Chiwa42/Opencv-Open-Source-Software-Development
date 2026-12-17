@@ -17,3 +17,5 @@
 614410085 蔡昇翰 資工碩二
 
 614410172 Ayush Kumar Computer Science and Information Engineering
+
+615415006 楊學鵬 電機碩一
