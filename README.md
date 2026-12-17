@@ -15,3 +15,5 @@
 615430047 蘇億庭 通訊碩一
 
 614410085 蔡昇翰 資工碩二
+
+614410172 Ayush Kumar Computer Science and Information Engineering
